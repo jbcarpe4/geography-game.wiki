@@ -1,0 +1,1 @@
+This geography quiz/game is a small project I started in order to gain a slightly better understand of how the GUI elements of Java worked. I created the model of the game in such a way to allow an easy implementation of any geographic capital quiz with a question and 4-answer format.
